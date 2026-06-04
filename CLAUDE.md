@@ -183,14 +183,24 @@ Create a detailed report including:
 - **Parameter mismatches**: Even minor differences in parameters or hyperparameters can affect results
 - **Evaluation protocol differences**: Ensure test set evaluation matches the paper exactly
 
-## When to Seek Clarification
+## Autonomous Task Execution
 
-Always ask the user when:
-- Implementation details are ambiguous or missing
-- Multiple valid interpretations exist
-- Computational requirements exceed available resources
-- Results significantly deviate from the paper despite careful implementation
-- The paper references other works for crucial details
+**CRITICAL**: The AI must autonomously execute ALL tasks without requiring user intervention, including:
+
+- **Manual Data Downloads**: Automatically download datasets from URLs, academic repositories, or data portals
+- **Manual Configuration**: Set up all necessary configurations, API keys, and environment variables
+- **Manual File Operations**: Create, modify, and organize all required files and directories
+- **Manual Process Execution**: Run all commands, scripts, and computational processes independently
+- **Manual Error Resolution**: Debug and fix issues without asking for user input
+- **Manual Resource Management**: Handle computational resources, memory, and storage autonomously
+
+The AI should only seek clarification when:
+- Implementation details are fundamentally ambiguous or missing
+- Multiple valid interpretations exist and the choice significantly impacts results
+- The paper references other works for crucial details that cannot be found
+- Results significantly deviate from the paper despite careful implementation and all debugging attempts
+
+**NEVER ask the user to perform manual tasks** - the AI must handle everything autonomously, including downloading data, setting up environments, running experiments, and resolving technical issues.
 
 ## Success Criteria
 
